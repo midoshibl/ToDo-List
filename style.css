@@ -1,0 +1,109 @@
+:root{
+    --gray:#333;
+    --green:#4bae4f;
+    --light-gray:#edeef0;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    min-height: 100vh;
+    background-color: var(--gray);
+    padding: 10px;
+}
+.todo-list{
+    max-width: 540px;
+    background-color: #fff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+    position: relative;
+}
+.todo-list .title{
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.todo-list .title img{
+    width: 30px;
+    margin-left: 10px;
+}
+.todo-list .row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+.todo-list .row input{
+    background-color: var(--light-gray);
+    border: none;
+    outline: none;
+    width: 80%;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 14px;
+
+}
+.todo-list .row .btn{
+    background-color: var(--green);
+    color: var(--light-gray);
+    border: none;
+    border-radius: 5px;
+    padding: 12px 30px;
+    cursor: pointer;
+}
+.todo-list .row .btn:hover{
+    background-color: var(--gray);
+    color: var(--light-gray);
+}
+ul li {
+    list-style: none;
+    font-size: 18px;
+    padding: 12px 8px 12px 50px;
+    position: relative;
+}
+ul li span{
+    position: absolute;
+    right: 15px;
+    top: 5px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 25px;
+}
+ul li::before{
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    background: url(./img/unchecked.png) center/cover;
+}
+ul li.checked::before{
+    background: url(./img/checked.png) center/cover;
+}
+ul li.checked{
+    text-decoration: line-through;
+}
+.del{
+    margin-top: 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: brown;
+    color: #fff;
+    width: 80px;
+    height: 40px;
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    display: none;
+}
+.del:hover{
+    background-color: rgb(122, 31, 31);
+    transform: scale(.96);
+    cursor: pointer;
+    transition: .5s;
+}
